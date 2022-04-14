@@ -7,6 +7,6 @@ Think about your target audience. It always helps to have one core audience you 
 - Can you find more information about them online? 
 - Can you talk to a few members of your target audience to ask them what they think is important?
 
-https://cmdmethods.nl/cards/stepping-stones/empathy-map
-https://cmdmethods.nl/cards/field/interview
-https://cmdmethods.nl/cards/field/focus-group
+* https://cmdmethods.nl/cards/stepping-stones/empathy-map
+* https://cmdmethods.nl/cards/field/interview
+* https://cmdmethods.nl/cards/field/focus-group
