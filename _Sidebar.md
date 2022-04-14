@@ -24,5 +24,5 @@
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
+* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
