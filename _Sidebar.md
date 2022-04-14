@@ -14,7 +14,9 @@
 
 ## Server-side
 * [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
+* [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
 * [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
+
 ## Client-side
 * [JavaScript concepts](https://github.com/cmda-bt/pt-course-21-22/wiki/javascript)
 * [Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
