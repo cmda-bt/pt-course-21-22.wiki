@@ -18,7 +18,8 @@
 * [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-21-22/wiki/javascript)
+* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
+* [API's](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
 * [Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
 ## Meta 
