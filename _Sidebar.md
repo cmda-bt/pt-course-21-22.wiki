@@ -8,7 +8,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
-* [Local Dev Environment](https://github.com/cmda-bt/pt-course-21-22/wiki/editor)
+* [Local Dev Environment](https://github.com/cmda-bt/pt-course-21-22/wiki/local)
 * [Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
 * [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
 
@@ -19,10 +19,10 @@
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
-* [API's](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
-* [Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
+* [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
+* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-21-22/wiki/progress)
+* [Progress](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
